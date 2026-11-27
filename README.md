@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mahmoud Ayman 👋
 
-<!--
-**mahmoud-ayman-web/mahmoud-ayman-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance web developer from Egypt. I build fast, clean websites and web apps.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML, CSS and JavaScript
+- Tailwind CSS
+- Firebase (Firestore, Authentication, Hosting)
+
+## Projects
+
+- A history learning platform with an admin panel and student accounts
+- My personal portfolio website
+
+## Currently
+
+- Learning JavaScript step by step and writing code I fully understand
+- Building websites for clients
+
+## Links
+
+- Portfolio: https://mahmoud-ayman-portfolio.web.app
